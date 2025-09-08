@@ -1,4 +1,4 @@
-# Rutvikshah14-RAG-Augmented-NLP-for-Intelligent-Property-Recommendations
+# RAG-Augmented-NLP-for-Intelligent-Property-Recommendations
 
 ## Dataset Description
 
